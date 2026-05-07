@@ -9,8 +9,8 @@ app =  FastAPI(title = 'Rag system', description = 'python tuttorial for rag sys
 app.add_middleware(
     CORSMiddleware,
     allow_origins = ['*'],
-    allowed_header = '*',
-    allowed_methods = ['*'],
+    allow_headers = ['*'],
+    allow_methods = ['*'],
 )
 
 app.include_router(router)

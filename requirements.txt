@@ -1,0 +1,10 @@
+oepnai
+fastapi
+pydantic
+dotenv
+uvicorn
+langchain
+chromadb
+tiktoken
+langchain-community
+langchain-openai
